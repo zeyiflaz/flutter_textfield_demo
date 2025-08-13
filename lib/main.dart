@@ -1,5 +1,6 @@
 import 'package:flutter/material.dart';
 import 'package:flutter_application_3/text_field_kullanimi.dart';
+import 'package:flutter_application_3/text_form_field_kullanimi.dart';
 
 void main() {
   runApp(const MyApp());
@@ -17,7 +18,7 @@ class MyApp extends StatelessWidget {
         body: Column(
           children: [
             Divider(color: Colors.black),
-            Expanded(child: TextFieldKullanimi()),
+            Expanded(child: TextFormFieldKullanimi()),
           ],
         ),
       ),
